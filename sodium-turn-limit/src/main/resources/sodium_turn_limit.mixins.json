@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "dev.personal.turnlimit.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "client": ["OcclusionCullerMixin", "RenderSectionMixin"],
+  "injectors": { "defaultRequire": 1 }
+}
